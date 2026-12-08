@@ -21,7 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-app
 .wrap{position:relative;padding:10px}
 .bar{position:sticky;top:8px;z-index:5;display:flex;gap:6px;justify-content:flex-end;pointer-events:none;height:0;overflow:visible}
 .bar button{pointer-events:auto;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center;box-shadow:0 1px 3px #0002}
-.bar button:disabled{opacity:.35;cursor:default}
+.bar button:disabled{opacity:.35;cursor:default}.bar button[hidden]{display:none}
 .bar button:focus-visible,.pop button:focus-visible,.pop input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .plan{overflow:auto;-webkit-overflow-scrolling:touch}
 .plan svg{display:block;width:100%;min-width:820px;height:auto;user-select:none;-webkit-user-select:none}
@@ -62,7 +62,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-app
 <script type="application/json" id="seed">{"stamp":1796741076713,"FAM":[{"n":"Trendy","col":"#e7c6f0"},{"n":"Party","col":"#f6c3d6"},{"n":"Artesanía","col":"#d3cdf5"},{"n":"Papelería","col":"#d3cdf5"},{"n":"Mascotas","col":"#9edcc6"},{"n":"Cocina","col":"#f8d898"},{"n":"Beauty","col":"#f6c4b2"},{"n":"Niño","col":"#f3e19a"},{"n":"Cargadores","col":"#cdd7c9"},{"n":"Llaveros/Gafas","col":"#eea088"},{"n":"Pilas","col":"#aebda8"},{"n":"Mecheros/Ceniceros","col":"#c7e3a4"},{"n":"LED","col":"#aebda8"},{"n":"Bolsas regalo","col":"#f6c3d6"},{"n":"Lazos","col":"#ec9dbb"},{"n":"Velas","col":"#ec9dbb"},{"n":"Globos","col":"#f6c3d6"},{"n":"Manualidades","col":"#d3cdf5"},{"n":"Pegatinas","col":"#b3a8ec"},{"n":"Repostería","col":"#f8d898"},{"n":"Sartenes","col":"#f0bd66"},{"n":"Tazas","col":"#f0bd66"},{"n":"Limpieza","col":"#b6d5f3"},{"n":"Baño","col":"#8dbde9"},{"n":"Gafas y llaveros","col":"#eea088"},{"n":"Perfumes","col":"#f6c4b2"},{"n":"Móvil","col":"#cdd7c9"},{"n":"Mecheros","col":"#cdd7c9"},{"n":"trendy","col":"#e6cfb3"},{"n":"numeros rojos","col":"#d9d9d9"},{"n":"velas","col":"#f3e19a"},{"n":"globos","col":"#c7e3a4"},{"n":"pegatinas","col":"#f2c6e9"},{"n":"einhorn","col":"#a9e0e6"},{"n":"kids","col":"#e6cfb3"},{"n":"stylex","col":"#d9d9d9"},{"n":"repo","col":"#f3e19a"},{"n":"sartenes","col":"#c7e3a4"}],"cur":"main","stores":[{"id":"main","name":"Calpe","SM":{"0:8":"Trendy","0:7":"Bolsas regalo","0:6":"Lazos","0:5":"Party","0:4":"numeros rojos","0:3":"velas","0:2":"velas","0:1":"globos","1:14":"globos","1:13":"globos","1:12":"globos","1:11":"Artesanía","1:10":"Artesanía","1:9":"Artesanía","1:8":"Artesanía","1:7":"Artesanía","1:6":"Artesanía","1:5":"pegatinas","1:4":"einhorn","1:3":"Papelería","1:2":"kids","1:1":"stylex","1:0":"Papelería","2:0":"Papelería","2:2":"Papelería","2:3":"Papelería","2:4":"Mascotas","2:5":"Mascotas","2:6":"Mascotas","2:7":"Mascotas","2:12":"repo","2:13":"Cocina","2:14":"sartenes","2:15":"Cocina","2:16":"Cocina","2:17":"Cocina","2:18":"Cocina","2:19":"Tazas","2:20":"Limpieza","10:21":"Mecheros/Ceniceros","10:22":"LED","14:12":"Pilas","10:20":"Cargadores","9:7":"Beauty","2:8":"Mascotas","5:2":"Baño","5:1":"Baño","9:13":"Cargadores","9:12":"Niño","9:11":"Llaveros/Gafas","9:10":"Perfumes","9:8":"Beauty","2:1":"Papelería","9:9":"Beauty","5:6":"Beauty","5:5":"Beauty","10:17":"Mecheros/Ceniceros","10:18":"LED","10:19":"Móvil"},"FL":{"9:8":2},"FR":[],"FU":[{"n":"Papelería|Peluche · Niño/Niña · Manualidades","x":2,"y":2,"w":11.3,"h":1.2,"k":"gon","rot":0},{"n":"0,55–3 € · Manualidades|Fiesta desechable + regalo","x":2,"y":4.7,"w":11.3,"h":1.2,"k":"gon","rot":0},{"n":"Marcos|Deco","x":2,"y":7.2,"w":11.3,"h":1.2,"k":"gon","rot":0},{"n":"Temporada","x":2,"y":9.6,"w":11.5,"h":1.2,"k":"gon","rot":0},{"n":"Textil humano|Bisutería · Textil humano","x":2,"y":12.2,"w":11.3,"h":1.2,"k":"gon","rot":0},{"n":"Textil hogar|Plástico almacenaje","x":2,"y":14.7,"w":10.8,"h":1.2,"k":"gon","rot":0},{"n":"Baño · Limpieza|LED · Alimentación","x":2,"y":17.8,"w":6.199999999999999,"h":1.2,"k":"gon","rot":0},{"n":"Caja","x":13.5,"y":14,"w":1.2,"h":2.6,"k":"cajaL","rot":2},{"n":"Puerta","x":14.85,"y":9.2,"w":0.3,"h":2.6,"k":"door","rot":0},{"n":"Almacén","x":0,"y":25.2,"w":11,"h":1.8,"k":"alm","rot":0},{"n":"Puerta","x":7,"y":22,"w":1,"h":0.3,"k":"door","rot":0}],"PG":{"v":[[15,9],[15,1],[0,1],[0,21],[0,21],[0,22],[7,22],[7,22],[8,22],[8,20],[13,20],[13,17],[15,17],[15,13],[15,13],[15,12],[15,12],[15,9]],"sh":[true,true,true,false,true,true,false,false,false,true,true,false,false,false,true,false,false,false],"inw":[false,false,false,false,false,false,false,false,false,false,true,false,false,false,false,false,false,false]}}]}</script>
 <script id="app">
 {
-const BODY=`<div class="wrap" id="wrap"><div class="bar"><button id="store" title="Tienda" aria-label="Elegir tienda" style="width:auto;padding:0 12px;font-size:14px;font-weight:700;white-space:nowrap"></button><button id="help1" title="Ayuda" aria-label="Ayuda">?</button><button id="legend" title="Leyenda de colores" aria-label="Leyenda de colores">≡</button><button id="undo" title="Deshacer" aria-label="Deshacer" disabled>↶</button><button id="addG" title="Añadir góndola" aria-label="Añadir góndola"><svg width="24" height="14" viewBox="0 0 24 14"><rect x="1" y="3" width="22" height="8" rx="2" fill="#9aa3ad"/></svg></button><button id="addC" title="Añadir caja" aria-label="Añadir caja"><svg width="22" height="16" viewBox="0 0 22 16"><path d="M15 2h3v12H4v-3h11z" fill="currentColor"/></svg></button><button id="pdf" title="Descargar PDF para imprimir" aria-label="Descargar PDF para imprimir" style="font-size:12px;font-weight:800">PDF</button><button id="share" title="Guardar para compartir" aria-label="Guardar para compartir" hidden>⤴</button></div><div class="plan" id="plan"><svg id="svg" role="img" aria-label="Plano de la tienda"></svg></div><div class="pop" id="pop" hidden></div></div>
+const BODY=`<div class="wrap" id="wrap"><div class="bar"><button id="store" title="Tienda" aria-label="Elegir tienda" style="width:auto;padding:0 12px;font-size:14px;font-weight:700;white-space:nowrap"></button><button id="help1" title="Ayuda" aria-label="Ayuda">?</button><button id="legend" title="Leyenda de colores" aria-label="Leyenda de colores">≡</button><button id="undo" title="Deshacer" aria-label="Deshacer" disabled>↶</button><button id="addG" title="Añadir góndola" aria-label="Añadir góndola"><svg width="24" height="14" viewBox="0 0 24 14"><rect x="1" y="3" width="22" height="8" rx="2" fill="#9aa3ad"/></svg></button><button id="addC" title="Añadir caja" aria-label="Añadir caja"><svg width="22" height="16" viewBox="0 0 22 16"><path d="M15 2h3v12H4v-3h11z" fill="currentColor"/></svg></button><button id="pdf" title="Descargar PDF para imprimir" aria-label="Descargar PDF para imprimir" style="font-size:12px;font-weight:800">PDF</button><button id="save" title="Descargar index.html para GitHub" aria-label="Descargar index.html para GitHub" hidden>⤓</button><button id="share" title="Guardar para compartir" aria-label="Guardar para compartir" hidden>⤴</button></div><div class="plan" id="plan"><svg id="svg" role="img" aria-label="Plano de la tienda"></svg></div><div class="pop" id="pop" hidden></div></div>
 <div id="help" hidden><div class="card" role="dialog" aria-labelledby="hT"><h2 id="hT">Cómo usar el plano</h2><ol>
 <li><span class="ic" style="background:#f6c3d6">1</span><span>Cada cuadradito es <b>1 metro de pared</b>. El color indica la familia de producto y el nombre aparece al lado.</span></li>
 <li><span class="ic">●</span><span><b>Toca</b> un cuadradito para ver qué lleva o cambiarlo.</span></li>
@@ -72,7 +72,8 @@ const BODY=`<div class="wrap" id="wrap"><div class="bar"><button id="store" titl
 <li><span class="ic">↶</span><span>Si te equivocas, <b>deshacer</b>.</span></li></ol>
 <small>Los cambios que hagas solo se guardan en tu dispositivo.</small><button class="ok" id="hOk">Entendido</button></div></div><div id="toast" hidden></div>`;
 document.body.insertAdjacentHTML('afterbegin',BODY);
-const LOCK=!(window.claude&&typeof window.claude.use==='function');
+const INCL=!!(window.claude&&typeof window.claude.use==='function');const EDIT=/[?&]editar\b/.test(location.search);const LOCK=!INCL&&!EDIT;
+if(!INCL){const sh=document.getElementById('share');sh.hidden=true;sh.style.display='none';}
 if(LOCK){['addG','addC','share'].forEach(id=>{const el=document.getElementById(id);el.hidden=true;el.style.display='none';});const li=[...document.querySelectorAll('#help li')].find(l=>l.textContent.includes('góndolas'));if(li)li.remove();document.documentElement.classList.add('locked');}
 const G={fiesta:['#f6c3d6','#ec9dbb'],hobby:['#d3cdf5','#b3a8ec'],mascotas:['#9edcc6','#9edcc6'],cocina:['#f8d898','#f0bd66'],hogar:['#b6d5f3','#8dbde9'],belleza:['#f6c4b2','#eea088'],tech:['#cdd7c9','#aebda8']};
 const BASE=[['Bolsas regalo',1,'fiesta'],['Lazos',1,'fiesta'],['Party',5,'fiesta'],['Velas',2,'fiesta'],['Globos',5,'fiesta'],['Manualidades',4,'hobby'],['Pegatinas',2,'hobby'],['Papelería',8,'hobby'],['Mascotas',7,'mascotas'],['Repostería',2,'cocina'],['Sartenes',2,'cocina'],['Cocina',5,'cocina'],['Tazas',1,'cocina'],['Limpieza',1,'hogar'],['Baño',1,'hogar'],['Beauty',4,'belleza'],['Gafas y llaveros',2,'belleza'],['Perfumes',1,'belleza'],['Móvil',2,'tech'],['LED',2,'tech'],['Mecheros',1,'tech'],['Pilas',1,'tech']];
@@ -80,16 +81,16 @@ const EXTRA=['#f3e19a','#c7e3a4','#f2c6e9','#a9e0e6','#e6cfb3','#d9d9d9'];
 const isFree=n=>/hueco|libre/i.test(n||'');
 const LS=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
 let STORES=(()=>{try{return JSON.parse(localStorage.getItem('stores_v1')||'null')}catch(e){return null}})();if(!Array.isArray(STORES)||!STORES.length)STORES=[{id:'main',name:'Calpe'}];
-const KF=(b,id)=>id==='main'?b:b+'@'+id;const PK=['slotmap_v6','flip_v1','free_v6','furn_v6','poly_v6'];
+const KF=(b,id)=>id==='main'?b:b+'@'+id;const PK=['slotmap_v6','del_v1','flip_v1','free_v6','furn_v6','poly_v6'];
 const FLAGS=['bay_v1','door_v1','bayleft','corner24','corner49','flip49'];
 const SEED=(()=>{try{return JSON.parse(document.getElementById('seed').textContent)}catch(e){return null}})();
 try{if(SEED&&SEED.stamp&&(+localStorage.getItem('seed_stamp')||0)<SEED.stamp){const w=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
   w('fam60',(SEED.FAM||[]).map(f=>({n:f.n,m:0,col:f.col})));
   const list=Array.isArray(SEED.stores)?SEED.stores:[{id:'main',name:'Calpe',SM:SEED.SM,FL:SEED.FL,FR:SEED.FR,FU:SEED.FU,PG:SEED.PG}];
-  list.forEach(st=>{w(KF('slotmap_v6',st.id),st.SM||{});w(KF('flip_v1',st.id),st.FL||{});w(KF('free_v6',st.id),st.FR||[]);w(KF('furn_v6',st.id),st.FU||null);w(KF('poly_v6',st.id),st.PG||null);});
+  list.forEach(st=>{w(KF('slotmap_v6',st.id),st.SM||{});w(KF('flip_v1',st.id),st.FL||{});w(KF('del_v1',st.id),st.DL||{});w(KF('free_v6',st.id),st.FR||[]);w(KF('furn_v6',st.id),st.FU||null);w(KF('poly_v6',st.id),st.PG||null);});
   STORES=list.map(st=>({id:String(st.id),name:String(st.name||'Tienda')}));w('stores_v1',STORES);if(!localStorage.getItem('store_cur'))localStorage.setItem('store_cur',SEED.cur||STORES[0].id);
   FLAGS.forEach(k=>localStorage.setItem(k,'1'));localStorage.setItem('seed_stamp',String(SEED.stamp));}}catch(e){}
-let CUR=(()=>{try{return localStorage.getItem('store_cur')}catch(e){return null}})()||STORES[0].id;if(!STORES.some(x=>x.id===CUR))CUR=STORES[0].id;
+let CUR=(()=>{try{return localStorage.getItem('store_cur')}catch(e){return null}})()||STORES[0].id;CUR='main';
 const K=b=>KF(b,CUR);
 const okCol=c=>/^#[0-9a-f]{6}$/i.test(c)?c:'#d9d9d9';
 let seq=null;
@@ -103,14 +104,15 @@ let SL=LS('slots60');
 if(!Array.isArray(SL)){SL=[];seq.forEach(f=>{for(let i=0;i<f.m;i++)SL.push(isFree(f.n)?null:f.n)});}
 SL=SL.map(x=>typeof x==='string'?x:null);
 let SM=LS(K('slotmap_v6'));SM=SM&&typeof SM==='object'&&!Array.isArray(SM)?Object.fromEntries(Object.entries(SM).filter(([k,v])=>typeof v==='string')):null;
+let DL=LS(K('del_v1'));DL=DL&&typeof DL==='object'&&!Array.isArray(DL)?DL:{};
 let FL=LS(K('flip_v1'));FL=FL&&typeof FL==='object'&&!Array.isArray(FL)?FL:{};
 let FR=(LS(K('free_v6'))||[]).filter(o=>o&&typeof o.n==='string'&&isFinite(o.x)&&isFinite(o.y)).map(o=>({n:o.n,x:+o.x,y:+o.y,rot:o.rot?1:0}));
 let FU=LS(K('furn_v6'));FU=Array.isArray(FU)?FU.filter(o=>o&&isFinite(o.x)&&isFinite(o.y)&&o.w>0&&o.h>0).map(o=>({n:String(o.n||''),x:+o.x,y:+o.y,w:+o.w,h:+o.h,k:['caja','gon','door','alm','cajaL'].includes(o.k)?o.k:'gon',rot:(o.rot|0)%4})):null;
 let PG=LS(K('poly_v6'));PG=PG&&Array.isArray(PG.v)&&PG.v.length>=4?{v:PG.v.map(p=>[+p[0],+p[1]]),sh:PG.v.map((_,i)=>!!(PG.sh&&PG.sh[i])),inw:PG.v.map((_,i)=>!!(PG.inw&&PG.inw[i]))}:null;
 const B4=[6,25,15,14];{const w=LS('walls60');if(Array.isArray(w)&&w.length===4)w.forEach((v,i)=>{if(v>0)B4[i]=v});}
 const hist=[];
-const save=()=>{try{localStorage.setItem('fam60',JSON.stringify(FAM.map(f=>({n:f.n,m:0,col:f.col}))));localStorage.setItem(K('slotmap_v6'),JSON.stringify(SM||{}));localStorage.setItem(K('free_v6'),JSON.stringify(FR));localStorage.setItem(K('flip_v1'),JSON.stringify(FL));localStorage.setItem(K('furn_v6'),JSON.stringify(FU));localStorage.setItem(K('poly_v6'),JSON.stringify(PG))}catch(e){}};
-function commit(fn){hist.push(JSON.stringify({FAM,SM,FR,FU,PG,FL}));if(hist.length>60)hist.shift();fn();save();draw();}
+const save=()=>{try{localStorage.setItem('fam60',JSON.stringify(FAM.map(f=>({n:f.n,m:0,col:f.col}))));localStorage.setItem(K('slotmap_v6'),JSON.stringify(SM||{}));localStorage.setItem(K('free_v6'),JSON.stringify(FR));localStorage.setItem(K('del_v1'),JSON.stringify(DL));localStorage.setItem(K('flip_v1'),JSON.stringify(FL));localStorage.setItem(K('furn_v6'),JSON.stringify(FU));localStorage.setItem(K('poly_v6'),JSON.stringify(PG))}catch(e){}};
+function commit(fn){hist.push(JSON.stringify({FAM,SM,FR,FU,PG,FL,DL}));if(hist.length>60)hist.shift();fn();save();draw();}
 const colOf=n=>{const f=FAM.find(f=>f.n===n);return f?f.col:'#d9d9d9'};
 const svg=document.getElementById('svg'),pop=document.getElementById('pop'),wrap=document.getElementById('wrap');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -151,7 +153,7 @@ function draw(){
   if(!FU.some(o=>o.k==='alm'))FU.push({n:'Almacén',x:bb.x0,y:bb.y1+1,w:Math.max(2,Wd*.7),h:1.6,k:'alm'});
   CELLS=[];let no=0;
   PG.v.forEach((a,i)=>{const b=PG.v[VI(i+1)],len=eLen(i);if(!PG.sh[i]||len<1)return;const u=[Math.sign(b[0]-a[0]),Math.sign(b[1]-a[1])],nn0=PG.inw&&PG.inw[i]?[u[1],-u[0]]:[-u[1],u[0]];
-    for(let k=0;k<Math.floor(len+1e-6);k++){const P=[a[0]+u[0]*k,a[1]+u[1]*k];const al=half(u[0]?Math.min(P[0],P[0]+u[0]):Math.min(P[1],P[1]+u[1]));const key=i+':'+al;const fv=FL[key]||0;let cn=fv===1?[-nn0[0],-nn0[1]]:nn0,Q=P,du=u;const last=k===Math.floor(len+1e-6)-1;
+    for(let k=0;k<Math.floor(len+1e-6);k++){const P=[a[0]+u[0]*k,a[1]+u[1]*k];const al=half(u[0]?Math.min(P[0],P[0]+u[0]):Math.min(P[1],P[1]+u[1]));const key=i+':'+al;if(DL[key])continue;const fv=FL[key]||0;let cn=fv===1?[-nn0[0],-nn0[1]]:nn0,Q=P,du=u;const last=k===Math.floor(len+1e-6)-1;
       if(fv===2&&(k===0||last)){const j=k===0?edgeNZ(i,-1):edgeNZ(i,1);const A=PG.v[VI(j)],B=PG.v[VI(j+1)];const p=[Math.sign(B[0]-A[0]),Math.sign(B[1]-A[1])];const pin=PG.inw&&PG.inw[VI(j)];const pn=pin?[p[1],-p[0]]:[-p[1],p[0]];const f1=k===0?p:u,f2=k===0?u:p,cvx=f1[0]*f2[1]-f1[1]*f2[0]<0;cn=cvx?pn:[-pn[0],-pn[1]];du=p;Q=k===0?[a[0]-p[0],a[1]-p[1]]:[b[0],b[1]];
         if(PG.sh[VI(j)]&&eLen(j)>=1){const C=k===0?a:b;Q=C;du=[pn[0]*band,pn[1]*band];cn=nn0;}}
       const xs=[Q[0],Q[0]+du[0],Q[0]+cn[0]*band,Q[0]+du[0]+cn[0]*band],ys=[Q[1],Q[1]+du[1],Q[1]+cn[1]*band,Q[1]+du[1]+cn[1]*band];
@@ -184,8 +186,8 @@ function draw(){
   while(i<CELLS.length){const c=CELLS[i];let j=i;while(j+1<CELLS.length&&CELLS[j+1].e===c.e&&CELLS[j+1].f===c.f&&CELLS[j+1].fl===c.fl)j++;
     if(c.f){const g=CELLS.slice(i,j+1),nn=c.nn,x0=Math.min(...g.map(m=>m.x)),x1=Math.max(...g.map(m=>m.x+m.w)),y0=Math.min(...g.map(m=>m.y)),y1=Math.max(...g.map(m=>m.y+m.h)),lab=esc(c.f);
       if(nn[1]!==0){const xm=(x0+x1)/2,row=(alt[c.e]=(alt[c.e]||0)+1)%2,ey=nn[1]<0?y0:y1,yy=nn[1]<0?Y(ey)-14-row*18:Y(ey)+16+row*18;
-        h+=`<line style="stroke:var(--mut)" x1="${X(xm)}" y1="${Y(ey)}" x2="${X(xm)}" y2="${nn[1]<0?yy+6:yy-7}" stroke-width=".8"/><text style="fill:var(--ink)" x="${X(xm)}" y="${yy}" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="600" pointer-events="none">${lab}</text>`;}
-      else{const ym=(y0+y1)/2,xx=nn[0]>0?X(x1)+8:X(x0)-8;h+=`<text style="fill:var(--ink)" x="${xx}" y="${Y(ym)}" text-anchor="${nn[0]>0?'start':'end'}" dominant-baseline="central" font-size="12.5" font-weight="600" pointer-events="none">${lab}</text>`;}}
+        h+=`<line style="stroke:var(--mut)" x1="${X(xm)}" y1="${Y(ey)}" x2="${X(xm)}" y2="${nn[1]<0?yy+6:yy-7}" stroke-width=".8"/><text style="fill:var(--ink)" class="wl" x="${X(xm)}" y="${yy}" text-anchor="middle" dominant-baseline="central" font-size="12.5" font-weight="700" pointer-events="none">${lab}</text>`;}
+      else{const ym=(y0+y1)/2,xx=nn[0]>0?X(x1)+8:X(x0)-8;h+=`<text style="fill:var(--ink)" class="wl" x="${xx}" y="${Y(ym)}" text-anchor="${nn[0]>0?'start':'end'}" dominant-baseline="central" font-size="12.5" font-weight="700" pointer-events="none">${lab}</text>`;}}
     i=j+1;}
   FR.forEach((o,j)=>{const w=o.rot?band:1,hh=o.rot?1:band;
     h+=`<g class="fm" data-j="${j}"><rect x="${X(o.x)+1}" y="${Y(o.y)+1}" width="${w*S-2}" height="${hh*S-2}" rx="3" fill="${colOf(o.n)}" stroke="#1a1a1a" stroke-width="1.5"/><text x="${X(o.x+w/2)}" y="${Y(o.y+hh/2)}" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="600" fill="#1a1a1a" pointer-events="none">${esc(o.n.slice(0,4))}</text></g>`;});
@@ -202,7 +204,8 @@ function splitAt(i,pt){const A=PG.v[i],B=PG.v[VI(i+1)];const H=isH(i);const t=H?
   const c=Math.round(t),a1=Math.max(lo,c-1),a2=Math.min(hi,c+1);if(a2-a1<1)return;const dir=Math.sign(H?B[0]-A[0]:B[1]-A[1]);const [p1,p2]=dir>0?[a1,a2]:[a2,a1];
   const mk=v=>H?[v,A[1]]:[A[0],v];commit(()=>{const f=PG.sh[i];PG.v.splice(i+1,0,mk(p1),mk(p1),mk(p2),mk(p2));PG.sh.splice(i+1,0,false,f,false,f);if(!PG.inw)PG.inw=PG.v.map(()=>false);else{const fi=PG.inw[i];PG.inw.splice(i+1,0,false,fi,false,fi);}
     const nm={};Object.entries(SM).forEach(([k,v])=>{let [e,al]=k.split(':');e=+e;al=+al;if(e>i)e+=4;else if(e===i){if(dir>0)e=al<p1?i:al<p2?i+2:i+4;else e=al>=p1?i:al>=p2?i+2:i+4;}nm[e+':'+al]=v;});SM=nm;
-    const nf={};Object.entries(FL).forEach(([k,v])=>{let [e,al]=k.split(':');e=+e;al=+al;if(e>i)e+=4;else if(e===i){if(dir>0)e=al<p1?i:al<p2?i+2:i+4;else e=al>=p1?i:al>=p2?i+2:i+4;}nf[e+':'+al]=v;});FL=nf;});}
+    const nf={};Object.entries(FL).forEach(([k,v])=>{let [e,al]=k.split(':');e=+e;al=+al;if(e>i)e+=4;else if(e===i){if(dir>0)e=al<p1?i:al<p2?i+2:i+4;else e=al>=p1?i:al>=p2?i+2:i+4;}nf[e+':'+al]=v;});FL=nf;
+    const nd={};Object.entries(DL).forEach(([k,v])=>{let [e,al]=k.split(':');e=+e;al=+al;if(e>i)e+=4;else if(e===i){if(dir>0)e=al<p1?i:al<p2?i+2:i+4;else e=al>=p1?i:al>=p2?i+2:i+4;}nd[e+':'+al]=v;});DL=nd;});}
 const cellAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest('#svg .cell'):null};
 function ghost(p,rot){let g=svg.querySelector('#ghost');if(!p){if(g)g.remove();return;}if(!g){g=document.createElementNS('http://www.w3.org/2000/svg','rect');g.id='ghost';g.setAttribute('rx','3');g.setAttribute('fill','none');g.setAttribute('stroke','#e4002b');g.setAttribute('stroke-width','2');g.setAttribute('stroke-dasharray','5 3');g.setAttribute('pointer-events','none');svg.appendChild(g);}
   const S=GEO.S;g.setAttribute('x',GEO.L+p.x*S);g.setAttribute('y',GEO.T+p.y*S);g.setAttribute('width',(rot?.9:1)*S);g.setAttribute('height',(rot?1:.9)*S);}
@@ -229,10 +232,10 @@ function setLen(i,L){const a=PG.v[i],b=PG.v[VI(i+1)];const u=[Math.sign(b[0]-a[0
   for(let k=j;eLen(k-1)<1e-9&&isH(k-2)===isH(j)&&Math.abs(ln(k-2)-ln(j))<1e-9&&VI(k-2)!==i;k-=2)grp.push(VI(k-2));
   commit(()=>{const vs=new Set();grp.forEach(g=>{vs.add(VI(g));vs.add(VI(g+1));});const H=isH(j);vs.forEach(x=>{if(H)PG.v[x][1]+=u[1]*dl;else PG.v[x][0]+=u[0]*dl;});});}
 function wallPop(i,cx,cy){pop.querySelectorAll('input').forEach(x=>{x.onchange=null;x.onkeydown=null});const len=Math.round(eLen(i)*100)/100;
-  pop.innerHTML=`<div class="row" style="margin:0;align-items:center"><button class="ib" data-a="dec" aria-label="Más corta">−</button><input type="number" inputmode="numeric" min="1" step="1" value="${len}" aria-label="Metros de la pared" style="width:80px;flex:none;text-align:center;font-size:18px;font-weight:700"><button class="ib" data-a="inc" aria-label="Más larga">+</button><button class="ib" data-a="sh" aria-label="Con o sin metros" style="${PG.sh[i]?'':'opacity:.4'}">▦</button><button class="ib" data-a="flip" aria-label="Cambiar de lado">⇄</button></div>`;
+  pop.innerHTML=`<div class="row" style="margin:0;align-items:center"><button class="ib" data-a="dec" aria-label="Más corta">−</button><input type="number" inputmode="numeric" min="1" step="1" value="${len}" aria-label="Metros de la pared" style="width:80px;flex:none;text-align:center;font-size:18px;font-weight:700"><button class="ib" data-a="inc" aria-label="Más larga">+</button><button class="ib" data-a="sh" aria-label="Con o sin metros" style="${PG.sh[i]?'':'opacity:.4'}">▦</button><button class="ib" data-a="flip" aria-label="Cambiar de lado">⇄</button>${Object.keys(DL).some(k=>+k.split(':')[0]===i)?'<button class="ib" data-a="rest" aria-label="Recuperar los metros quitados" title="Recuperar los metros quitados">↺</button>':''}</div>`;
   place(cx,cy);const inp=pop.querySelector('input');
   const again=()=>wallPop(i,cx,cy);
-  pop.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;if(a==='inc')setLen(i,eLen(i)+1);else if(a==='dec')setLen(i,eLen(i)-1);else if(a==='flip')commit(()=>{if(!PG.inw)PG.inw=PG.v.map(()=>false);PG.inw[i]=!PG.inw[i]});else commit(()=>{PG.sh[i]=!PG.sh[i]});again();};
+  pop.onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;if(a==='inc')setLen(i,eLen(i)+1);else if(a==='dec')setLen(i,eLen(i)-1);else if(a==='rest')commit(()=>{Object.keys(DL).forEach(k=>{if(+k.split(':')[0]===i)delete DL[k];});});else if(a==='flip')commit(()=>{if(!PG.inw)PG.inw=PG.v.map(()=>false);PG.inw[i]=!PG.inw[i]});else commit(()=>{PG.sh[i]=!PG.sh[i]});again();};
   inp.onchange=()=>{const v=parseInt(inp.value,10);if(v>=1){setLen(i,v);again();}else inp.value=len;};
   inp.onkeydown=e=>{if(e.key==='Enter')inp.onchange();};
   const vis=svg.querySelector(`.edge[data-e="${i}"] line.vis`);if(vis)vis.style.stroke='var(--red)';}
@@ -252,7 +255,7 @@ svg.addEventListener('pointermove',e=>{if(!pd)return;if(!pd.on){if(Math.hypot(e.
   else{let q;if(pd.k==='fm'){const o=FR[pd.id];q={x:snap(o.x+p.x-pd.pt.x),y:snap(o.y+p.y-pd.pt.y)};}else q={x:snap(p.x-.5),y:snap(p.y-.45)};pd.drop=q;ghost(q,pd.k==='fm'&&FR[pd.id].rot);}});
 svg.addEventListener('pointerup',e=>{if(!pd)return;const d=pd;pd=null;ghost(null);
   if(!d.on){
-    if(d.k==='cell'){const c=CELLS[d.id];d.g.classList.add('sel');famPicker(c.f,e.clientX,e.clientY,n=>commit(()=>{if(n)SM[c.key]=n;else delete SM[c.key];}),`<button class="ib" id="cflip" aria-label="Al otro lado de la pared">⇅</button>`);pop.querySelector('#cflip').onclick=()=>{closePop();commit(()=>{const v=FL[c.key]||0;const nx=v===0?1:(v===1&&c.end?2:0);if(nx)FL[c.key]=nx;else delete FL[c.key];});};return;}
+    if(d.k==='cell'){const c=CELLS[d.id];d.g.classList.add('sel');famPicker(c.f,e.clientX,e.clientY,n=>commit(()=>{if(n)SM[c.key]=n;else delete SM[c.key];}),LOCK?'':`<button class="ib" id="cflip" aria-label="Al otro lado de la pared" title="Al otro lado de la pared">⇅</button><button class="ib x" id="cdel" aria-label="Quitar este metro" title="Quitar este metro">✕</button>`);if(LOCK)return;pop.querySelector('#cdel').onclick=()=>{closePop();commit(()=>{DL[c.key]=1;delete SM[c.key];delete FL[c.key];});};pop.querySelector('#cflip').onclick=()=>{closePop();commit(()=>{const v=FL[c.key]||0;const nx=v===0?1:(v===1&&c.end?2:0);if(nx)FL[c.key]=nx;else delete FL[c.key];});};return;}
     if(d.k==='fm'){const j=d.id,o=FR[j];d.g.classList.add('sel');famPicker(o.n,e.clientX,e.clientY,n=>commit(()=>{if(n)o.n=n;else FR.splice(j,1);}),`<button class="ib" id="frot" aria-label="Girar">↻</button><button class="ib x" id="fdel" aria-label="Quitar">✕</button>`);
       pop.querySelector('#frot').onclick=()=>{closePop();commit(()=>{o.rot=o.rot?0:1})};pop.querySelector('#fdel').onclick=()=>{closePop();commit(()=>{FR.splice(j,1)})};return;}
     if(d.k==='obj'){d.g.classList.add('sel');objPop(d.id,e.clientX,e.clientY);return;}
@@ -268,7 +271,7 @@ svg.addEventListener('pointerup',e=>{if(!pd)return;const d=pd;pd=null;ghost(null
     else if(d.drop)commit(()=>{o.x=d.drop.x;o.y=d.drop.y});else draw();}});
 svg.addEventListener('pointercancel',()=>{if(pd&&pd.orig)PG=JSON.parse(pd.orig);pd=null;ghost(null);draw();});
 document.addEventListener('pointerdown',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!svg.contains(e.target))closePop();});
-function undo(){if(!hist.length)return;const st=JSON.parse(hist.pop());FAM=st.FAM;SM=st.SM;FL=st.FL||{};FR=st.FR;FU=st.FU;PG=st.PG;closePop();save();draw();}
+function undo(){if(!hist.length)return;const st=JSON.parse(hist.pop());FAM=st.FAM;SM=st.SM;FL=st.FL||{};DL=st.DL||{};FR=st.FR;FU=st.FU;PG=st.PG;closePop();save();draw();}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop();if((e.ctrlKey||e.metaKey)&&e.key==='z'&&e.target.tagName!=='INPUT'){e.preventDefault();undo();}});
 document.getElementById('undo').onclick=undo;
 const mid=()=>{const b=bbox();return{x:snap((b.x0+b.x1)/2-2),y:snap((b.y0+b.y1)/2)}};
@@ -287,21 +290,23 @@ help.onclick=e=>{if(e.target===help)document.getElementById('hOk').click();};
 try{if(!localStorage.getItem('help_seen'))help.hidden=false;}catch(e){}
 const toast=document.getElementById('toast');const say=(t)=>{toast.textContent=t;toast.hidden=false;clearTimeout(say.t);say.t=setTimeout(()=>toast.hidden=true,3500);};
 let ART=null;const shareB=document.getElementById('share');
-try{if(!LOCK)claude.use('artifact').then(a=>{ART=a;if(a)shareB.hidden=false;}).catch(()=>{});}catch(e){}
-shareB.onclick=async()=>{if(!ART)return;const stamp=Date.now();
+try{if(INCL)claude.use('artifact').then(a=>{ART=a;if(a)shareB.hidden=false;}).catch(()=>{});}catch(e){}
+function buildHtml(stamp){
   const g=(b,id)=>{try{return JSON.parse(localStorage.getItem(KF(b,id))||'null')}catch(e){return null}};
-  const stores=STORES.map(x=>x.id===CUR?{id:x.id,name:x.name,SM,FL,FR,FU,PG}:{id:x.id,name:x.name,SM:g('slotmap_v6',x.id)||{},FL:g('flip_v1',x.id)||{},FR:g('free_v6',x.id)||[],FU:g('furn_v6',x.id),PG:g('poly_v6',x.id)});
+  const stores=STORES.map(x=>x.id===CUR?{id:x.id,name:x.name,SM,FL,DL,FR,FU,PG}:{id:x.id,name:x.name,SM:g('slotmap_v6',x.id)||{},FL:g('flip_v1',x.id)||{},DL:g('del_v1',x.id)||{},FR:g('free_v6',x.id)||[],FU:g('furn_v6',x.id),PG:g('poly_v6',x.id)});
   const seed=JSON.stringify({stamp,FAM,cur:CUR,stores}).replace(/</g,'\\u003c');
   const meta=(document.querySelector('meta[name="claude:search"]')||{}).content||'';
   const ST='<'+'/script>';
-  const html='<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Plano</title>\n<meta name="claude:search" content="'+esc(meta)+'">\n<style id="mainstyle">'+document.getElementById('mainstyle').textContent+'</style>\n</head>\n<body>\n<script type="application/json" id="seed">'+seed+ST+'\n<script id="app">'+document.getElementById('app').textContent+ST+'\n</body>\n</html>';
+  const html='<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Plano</title>\n<meta property="og:title" content="Plano">\n<meta name="claude:search" content="'+esc(meta)+'">\n<style id="mainstyle">'+document.getElementById('mainstyle').textContent+'</style>\n</head>\n<body>\n<script type="application/json" id="seed">'+seed+ST+'\n<script id="app">'+document.getElementById('app').textContent+ST+'\n</body>\n</html>';
+  return html;}
+shareB.onclick=async()=>{if(!ART)return;const stamp=Date.now();const html=buildHtml(stamp);
   shareB.disabled=true;say('Guardando…');
   try{localStorage.setItem('seed_stamp',String(stamp));await ART.publish(html);say('Guardado. Ya puedes compartir el enlace.');}
   catch(err){const m=String(err&&(err.code||err.message||err));if(/not_writer|not_granted/.test(m)){shareB.hidden=true;say('Solo la dueña del plano puede guardarlo.');}else if(/conflict/.test(m))say('Se ha actualizado mientras guardabas. Vuelve a intentarlo.');else say('No se ha podido guardar. Inténtalo otra vez.');}
   shareB.disabled=false;};
 const curName=()=>(STORES.find(x=>x.id===CUR)||{}).name||'Tienda';
 const storeB=document.getElementById('store');const saveStores=()=>{try{localStorage.setItem('stores_v1',JSON.stringify(STORES))}catch(e){}};
-const paintStore=()=>{storeB.textContent=curName()+' ▾';storeB.hidden=LOCK&&STORES.length<2;};paintStore();
+const paintStore=()=>{storeB.textContent=curName()+' ▾';storeB.hidden=true;storeB.style.display='none';};paintStore();
 const goStore=id=>{try{localStorage.setItem('store_cur',id)}catch(e){}location.reload();};
 storeB.onclick=e=>{const r=e.currentTarget.getBoundingClientRect();
   pop.innerHTML=STORES.map(x=>`<button class="lg ${x.id===CUR?'on':''}" data-s="${esc(x.id)}">${esc(x.name)}${x.id===CUR?'<b>✓</b>':''}</button>`).join('')+(LOCK?'':`<div class="row"><input id="sname" value="${esc(curName())}" aria-label="Nombre de esta tienda"></div><div class="row"><button class="ib" id="snew" title="Tienda nueva en blanco" aria-label="Tienda nueva en blanco">＋</button><button class="ib" id="sdup" title="Duplicar esta tienda" aria-label="Duplicar esta tienda">⧉</button>${STORES.length>1?'<button class="ib x" id="sdel" title="Borrar esta tienda" aria-label="Borrar esta tienda">✕</button>':''}</div>`);
@@ -310,7 +315,7 @@ storeB.onclick=e=>{const r=e.currentTarget.getBoundingClientRect();
   if(LOCK)return;
   const nm=pop.querySelector('#sname');nm.onchange=()=>{const v=nm.value.trim();if(!v)return;STORES.find(x=>x.id===CUR).name=v;saveStores();paintStore();};nm.onkeydown=ev=>{if(ev.key==='Enter')nm.onchange();};
   pop.querySelector('#snew').onclick=()=>{const id='s'+Date.now();const w=(b,v)=>localStorage.setItem(KF(b,id),JSON.stringify(v));
-    w('poly_v6',{v:[[15,20],[15,0],[0,0],[0,20]],sh:[true,true,true,true],inw:[false,false,false,false]});w('furn_v6',[{n:'Puerta',x:13,y:19.85,w:2,h:.3,k:'door',rot:0}]);w('slotmap_v6',{});w('flip_v1',{});w('free_v6',[]);
+    w('poly_v6',{v:[[15,20],[15,0],[0,0],[0,20]],sh:[true,true,true,true],inw:[false,false,false,false]});w('furn_v6',[{n:'Puerta',x:13,y:19.85,w:2,h:.3,k:'door',rot:0}]);w('slotmap_v6',{});w('flip_v1',{});w('del_v1',{});w('free_v6',[]);
     STORES.push({id,name:'Tienda '+(STORES.length+1)});saveStores();goStore(id);};
   pop.querySelector('#sdup').onclick=()=>{save();const id='s'+Date.now();PK.forEach(b=>{const v=localStorage.getItem(K(b));if(v!=null)localStorage.setItem(KF(b,id),v);});STORES.push({id,name:curName()+' (copia)'});saveStores();goStore(id);};
   const del=pop.querySelector('#sdel');if(del){let arm=false;del.onclick=()=>{if(!arm){arm=true;del.textContent='¿?';setTimeout(()=>{arm=false;del.textContent='✕'},2500);return;}
@@ -323,24 +328,28 @@ pdfB.onclick=async()=>{closePop();pdfB.disabled=true;say('Preparando el PDF…')
   try{draw();
     const clone=svg.cloneNode(true);const src=svg.querySelectorAll('*'),dst=clone.querySelectorAll('*');
     src.forEach((el,i)=>{const cs=getComputedStyle(el);const d=dst[i];PROPS.forEach(p=>{const v=cs.getPropertyValue(p);if(v)d.style.setProperty(p,v);});});
-    clone.querySelectorAll('.vert').forEach(n=>n.remove());clone.querySelectorAll('.edge').forEach(n=>n.remove());
+    clone.querySelectorAll('.vert').forEach(n=>n.remove());clone.querySelectorAll('text.wl').forEach(t=>{t.style.fill='#000';t.style.fontWeight='700';});clone.querySelectorAll('.edge').forEach(n=>n.remove());
     const vb=svg.viewBox.baseVal;clone.setAttribute('width',vb.width);clone.setAttribute('height',vb.height);clone.setAttribute('xmlns','http://www.w3.org/2000/svg');
     const xml=new XMLSerializer().serializeToString(clone);
     const img=new Image();await new Promise((ok,ko)=>{img.onload=ok;img.onerror=ko;img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(xml);});
-    const sc=3,cv=document.createElement('canvas');cv.width=vb.width*sc;cv.height=vb.height*sc;const cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height);cx.drawImage(img,0,0,cv.width,cv.height);
+    const sc=4,cv=document.createElement('canvas');cv.width=vb.width*sc;cv.height=vb.height*sc;const cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height);cx.drawImage(img,0,0,cv.width,cv.height);
     if(!window.jspdf)await loadJs('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
     const land=vb.width>vb.height;const doc=new window.jspdf.jsPDF({orientation:land?'landscape':'portrait',unit:'mm',format:'a4'});
     const PW=doc.internal.pageSize.getWidth(),PH=doc.internal.pageSize.getHeight(),m=10;
-    const d=new Date();doc.setFontSize(14);doc.text('Plano de la tienda · '+curName(),m,m+4);doc.setFontSize(9);doc.setTextColor(110);doc.text(d.toLocaleDateString('es-ES')+' · '+CELLS.length+' m de pared',PW-m,m+4,{align:'right'});
+    const d=new Date();doc.setFontSize(9);doc.setTextColor(110);doc.text(d.toLocaleDateString('es-ES')+' · '+CELLS.length+' m de pared',PW-m,m+4,{align:'right'});
     const top=m+9,aw=PW-2*m,ah=PH-top-m,r=Math.min(aw/vb.width,ah/vb.height),w=vb.width*r,h=vb.height*r;
     doc.addImage(cv.toDataURL('image/png'),'PNG',m+(aw-w)/2,top,w,h);
     const blob=doc.output('blob');const name='plano-tienda-'+d.toISOString().slice(0,10)+'.pdf';
     let done=false;
-    if(!LOCK){try{const dl=await claude.use('downloads');if(dl){await dl.save({filename:name,data:blob});done=true;}}catch(err){if(/declin|cancel|abort/i.test(String(err&&(err.code||err.message))))done=true;}}
+    if(INCL){try{const dl=await claude.use('downloads');if(dl){await dl.save({filename:name,data:blob});done=true;}}catch(err){if(/declin|cancel|abort/i.test(String(err&&(err.code||err.message))))done=true;}}
     if(!done){const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
     say('PDF listo.');
   }catch(err){say('No se ha podido crear el PDF. Inténtalo otra vez.');}
   finally{if(prevTheme==null)root.removeAttribute('data-theme');else root.setAttribute('data-theme',prevTheme);draw();pdfB.disabled=false;}};
+const saveB=document.getElementById('save');if(!INCL&&EDIT)saveB.hidden=false;
+saveB.onclick=()=>{const stamp=Date.now();const html=buildHtml(stamp);try{localStorage.setItem('seed_stamp',String(stamp));}catch(e){}
+  const u=URL.createObjectURL(new Blob([html],{type:'text/html'}));const a=document.createElement('a');a.href=u;a.download='index.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  say('Descargado. Sube este index.html a GitHub.');};
 draw();
 }
 </script>
